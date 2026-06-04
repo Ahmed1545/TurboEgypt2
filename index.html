@@ -412,9 +412,6 @@ nav img{width:95px}
 .btn-wa-full:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(37,211,102,.45);animation:none}
 .btn-wa-full svg{width:24px;height:24px}
 
-.btn-call{display:flex;align-items:center;justify-content:center;gap:8px;background:transparent;color:#bbb;text-decoration:none;padding:14px;font-size:15px;font-weight:700;border-radius:10px;border:1px solid var(--border);margin-top:10px;transition:all .2s}
-.btn-call:hover{color:#fff;border-color:#333;background:rgba(255,255,255,.03)}
-
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .chip{
   display:flex;align-items:center;gap:5px;
@@ -548,7 +545,7 @@ footer span{color:var(--blue2);font-weight:900}
       <img src="https://static.wixstatic.com/media/f8bc45_6163b08e7afd4928abf3665ba2ba1e68~mv2.jpg" alt="Waterless Wash" fetchpriority="high" loading="eager" decoding="async">
       <div class="kit-item-info">
         <div class="ki-name">Waterless Wash & Wax</div>
-        <div class="ki-price">170 ج</div>
+        <div class="ki-price"><span id="hero-wash-old">310</span> ج</div>
       </div>
     </div>
     <div class="kit-plus">+</div>
@@ -556,21 +553,21 @@ footer span{color:var(--blue2);font-weight:900}
       <img src="https://static.wixstatic.com/media/f8bc45_1d280f30fc9443b092dc9e125083e5af~mv2.jpg" alt="Microfiber Towel" fetchpriority="high" loading="eager" decoding="async">
       <div class="kit-item-info">
         <div class="ki-name">فوطة 1200 GSM</div>
-        <div class="ki-price">180 ج</div>
+        <div class="ki-price"><span id="hero-towel-old">300</span> ج</div>
       </div>
     </div>
     <div class="kit-plus">=</div>
     <div class="kit-equals">
       <div class="ke-label">سعر الكيت</div>
-      <div class="ke-price">320<sup style="font-size:16px">ج</sup></div>
-      <div class="ke-save">وفّر 30 ج 🎉</div>
+      <div class="ke-price"><span id="hero-kit-price">350</span><sup style="font-size:16px">ج</sup></div>
+      <div class="ke-save">وفّر <span id="hero-kit-save">260</span> ج 🎉</div>
     </div>
   </div>
 
   <div class="hero-btns">
     <a href="#order-section" class="btn-wa">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.374 0 0 5.373 0 12c0 2.117.549 4.109 1.503 5.845L.057 23.428a.75.75 0 0 0 .915.915l5.584-1.446C8.169 23.536 10.065 24 12 24c6.626 0 12-5.374 12-12S18.626 0 12 0z"/></svg>
-      اطلب الكيت — <span id="hero-btn-price">395</span> ج
+      اطلب الكيت — <span id="hero-btn-price">425</span> ج
     </a>
   </div>
 
@@ -697,7 +694,7 @@ footer span{color:var(--blue2);font-weight:900}
           </div>
           <div class="prod-price-row">
             <div class="prod-price">170 ج</div>
-            <div class="prod-old">200 ج</div>
+            <div class="prod-old">310 ج</div>
           </div>
         </div>
       </div>
@@ -716,7 +713,7 @@ footer span{color:var(--blue2);font-weight:900}
           </div>
           <div class="prod-price-row">
             <div class="prod-price">180 ج</div>
-            <div class="prod-old">250 ج</div>
+            <div class="prod-old">300 ج</div>
           </div>
         </div>
       </div>
@@ -768,21 +765,21 @@ footer span{color:var(--blue2);font-weight:900}
         <div class="os-item">
           <img src="https://static.wixstatic.com/media/f8bc45_6163b08e7afd4928abf3665ba2ba1e68~mv2.jpg" alt="" loading="lazy" decoding="async">
           <span class="os-item-name"><span id="sum-q-wash">1</span>x Waterless Wash & Wax</span>
-          <span class="os-item-price">170 ج</span>
+          <span class="os-item-price"><span id="sum-wash-subtotal">170</span> ج</span>
         </div>
         <div class="os-item">
           <img src="https://static.wixstatic.com/media/f8bc45_1d280f30fc9443b092dc9e125083e5af~mv2.jpg" alt="" loading="lazy" decoding="async">
           <span class="os-item-name"><span id="sum-q-towel">1</span>x فوطة مايكروفايبر 1200 GSM</span>
-          <span class="os-item-price">180 ج</span>
+          <span class="os-item-price"><span id="sum-towel-subtotal">180</span> ج</span>
         </div>
       </div>
       <div class="os-total">
-        <div class="os-total-row"><span class="ot-label">إجمالي المنتجات</span><span class="ot-val cross"><span id="total-old-price">350</span> ج</span></div>
-        <div class="os-total-row"><span class="ot-label">خصم الكيت المجمّع</span><span class="ot-val green">— <span id="total-save">30</span> ج</span></div>
+        <div class="os-total-row"><span class="ot-label">إجمالي المنتجات</span><span class="ot-val cross"><span id="total-old-price">610</span> ج</span></div>
+        <div class="os-total-row"><span class="ot-label">خصم الكيت المجمّع</span><span class="ot-val green">— <span id="total-save">260</span> ج</span></div>
         <div class="os-total-row"><span class="ot-label">الشحن</span><span class="ot-val">75 ج</span></div>
         <div class="os-final">
           <span class="of-label">الإجمالي النهائي</span>
-          <span class="of-price"><span id="total-price">395</span><sup>ج</sup></span>
+          <span class="of-price"><span id="total-price">425</span><sup>ج</sup></span>
         </div>
       </div>
     </div>
@@ -793,12 +790,12 @@ footer span{color:var(--blue2);font-weight:900}
       
       <div class="price-block">
         <div class="ptag">🔥 عرض خاص</div>
-        <div class="p-main"><span id="total-price-2">395</span><sup>ج</sup></div>
+        <div class="p-main"><span id="total-price-2">425</span><sup>ج</sup></div>
         <div class="p-old-row">
-          <span class="p-old"><span id="total-old-price-2">350</span> ج</span>
-          <span class="p-save">وفّر <span id="total-save-2">30</span> ج</span>
+          <span class="p-old"><span id="total-old-price-2">610</span> ج</span>
+          <span class="p-save">وفّر <span id="total-save-2">260</span> ج</span>
         </div>
-        <div class="p-note">خصم إضافي 30 جنيهاً لكل كيت كامل تضيفه لطلبك!</div>
+        <div class="p-note">🎉 وفّرت <span id="p-note-save">260</span> جنيه مقارنةً بالسعر الأصلي!</div>
       </div>
       
       <p style="font-size:14px;color:#8899bb;font-weight:900;margin-bottom:10px;margin-top:20px;">1. محتويات الطلب (يمكنك زيادة أي منتج بحرية):</p>
@@ -853,9 +850,8 @@ footer span{color:var(--blue2);font-weight:900}
         <div class="product-btns" style="display:flex;flex-direction:column;gap:10px">
           <button type="submit" class="btn-wa-full" id="submit-btn">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.374 0 0 5.373 0 12c0 2.117.549 4.109 1.503 5.845L.057 23.428a.75.75 0 0 0 .915.915l5.584-1.446C8.169 23.536 10.065 24 12 24c6.626 0 12-5.374 12-12S18.626 0 12 0z"/></svg>
-            تأكيد الطلب — <span id="btn-total-price">395</span> ج
+            تأكيد الطلب — <span id="btn-total-price">425</span> ج
           </button>
-          <a href="tel:+201150494609" class="btn-call">📞 أو اتصل بينا مباشرة</a>
         </div>
       </form>
       
@@ -907,7 +903,7 @@ footer span{color:var(--blue2);font-weight:900}
   <div class="final-btns reveal">
     <a href="#order-section" class="btn-wa">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.374 0 0 5.373 0 12c0 2.117.549 4.109 1.503 5.845L.057 23.428a.75.75 0 0 0 .915.915l5.584-1.446C8.169 23.536 10.065 24 12 24c6.626 0 12-5.374 12-12S18.626 0 12 0z"/></svg>
-      اطلب الكيت — <span id="hero-btn-price-2">395</span> ج
+      اطلب الكيت — <span id="hero-btn-price-2">425</span> ج
     </a>
   </div>
   <div class="guarantees reveal">
@@ -922,7 +918,7 @@ footer span{color:var(--blue2);font-weight:900}
 
 <div class="mobile-sticky-cta">
   <a href="#order-section">
-    اطلب الكيت — <span id="sticky-price">395</span> جنيه
+    اطلب الكيت — <span id="sticky-price">425</span> جنيه
   </a>
 </div>
 
@@ -930,8 +926,13 @@ footer span{color:var(--blue2);font-weight:900}
 // ── Variables & Logic for Custom Bundling ──
 let qWash = 1;
 let qTowel = 1;
-let finalPrice = 395; 
+let finalPrice = 425; 
 const shippingCost = 75; // تم إضافة مصاريف الشحن
+
+const WASH_PRICE = 170;
+const TOWEL_PRICE = 180;
+const WASH_OLD_PRICE = 310;
+const TOWEL_OLD_PRICE = 300;
 
 function updateCart(item, step) {
   if(item === 'wash') { 
@@ -948,22 +949,37 @@ function updateCart(item, step) {
 }
 
 function calculateTotal() {
-  const subtotal = (qWash * 170) + (qTowel * 180);
-  const completeKits = Math.min(qWash, qTowel);
-  const discount = completeKits * 30;
-  
-  // حساب الإجمالي النهائي شاملاً الشحن
-  finalPrice = subtotal - discount + shippingCost;
+  const subtotal = (qWash * WASH_PRICE) + (qTowel * TOWEL_PRICE);
+  const oldPrice = (qWash * WASH_OLD_PRICE) + (qTowel * TOWEL_OLD_PRICE);
+  const discount = oldPrice - subtotal;
 
-  // تأمين الكود باستخدام if(element) لتجنب أخطاء الكونسول
-  if(document.getElementById('total-old-price')) document.getElementById('total-old-price').innerText = subtotal;
-  if(document.getElementById('total-old-price-2')) document.getElementById('total-old-price-2').innerText = subtotal;
+  finalPrice = subtotal + shippingCost;
+
+  // Summary item subtotals
+  const sumWash = document.getElementById('sum-wash-subtotal');
+  if(sumWash) sumWash.innerText = qWash * WASH_PRICE;
+  const sumTowel = document.getElementById('sum-towel-subtotal');
+  if(sumTowel) sumTowel.innerText = qTowel * TOWEL_PRICE;
+
+  // Hero kit preview
+  const heroWashOld = document.getElementById('hero-wash-old');
+  if(heroWashOld) heroWashOld.innerText = qWash * WASH_OLD_PRICE;
+  const heroTowelOld = document.getElementById('hero-towel-old');
+  if(heroTowelOld) heroTowelOld.innerText = qTowel * TOWEL_OLD_PRICE;
+  const heroKitPrice = document.getElementById('hero-kit-price');
+  if(heroKitPrice) heroKitPrice.innerText = subtotal;
+  const heroKitSave = document.getElementById('hero-kit-save');
+  if(heroKitSave) heroKitSave.innerText = discount;
+
+  // Order summary
+  if(document.getElementById('total-old-price')) document.getElementById('total-old-price').innerText = oldPrice;
+  if(document.getElementById('total-old-price-2')) document.getElementById('total-old-price-2').innerText = oldPrice;
   if(document.getElementById('total-save')) document.getElementById('total-save').innerText = discount;
   if(document.getElementById('total-save-2')) document.getElementById('total-save-2').innerText = discount;
   if(document.getElementById('total-price')) document.getElementById('total-price').innerText = finalPrice;
   if(document.getElementById('total-price-2')) document.getElementById('total-price-2').innerText = finalPrice;
   if(document.getElementById('btn-total-price')) document.getElementById('btn-total-price').innerText = finalPrice;
-  
+
   const stickyPrice = document.getElementById('sticky-price');
   if(stickyPrice) stickyPrice.innerText = finalPrice;
   
@@ -972,6 +988,9 @@ function calculateTotal() {
   
   const heroBtnPrice2 = document.getElementById('hero-btn-price-2');
   if(heroBtnPrice2) heroBtnPrice2.innerText = finalPrice;
+
+  const pNoteSave = document.getElementById('p-note-save');
+  if(pNoteSave) pNoteSave.innerText = discount;
 }
 
 // دالة تحويل الأرقام العربية (الهندية) إلى إنجليزية
